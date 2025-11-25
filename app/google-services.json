@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "696078801816",
+    "project_id": "applicationid-8f2f6",
+    "storage_bucket": "applicationid-8f2f6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:696078801816:android:8270406ae1c8960390e9ed",
+        "android_client_info": {
+          "package_name": "com.tecsup.authfirebaseapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDAPg_RVD1_NcMiw_kVoYOxWoLg6KX4ZYk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
